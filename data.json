@@ -38,10 +38,10 @@
   "superAdmins": [],
   "consoleStatuses": [],
 "modVersions": {
-  "Sotion": "1.1.2",
-  "WalkSimulator": "1.0.9",
-  "Gorilla Tail": "3.2.4",
-  "Overstocked": "1.2.3"
+  "Sotion": "1.1.3",
+  "WalkSimulator": "1.0.10",
+  "Gorilla Tail": "3.2.5",
+  "Overstocked": "1.2.4"
 },
   "cleanUpForestObjectNames": [
     "UnityTempFile-40046767f4fbddc49a53cc5e88a53b66 (combined by EdMeshCombiner)"
